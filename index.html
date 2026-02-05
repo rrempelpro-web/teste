@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TETRIS 2060</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>TETRIS 2060</h1>
+      <p>Retro-futurismo em órbita • Controles: ← → ↓, Z/X, espaço</p>
+    </header>
+
+    <section class="game-layout">
+      <div class="frame radar-frame">
+        <h2>Painel</h2>
+        <dl>
+          <div><dt>Pontos</dt><dd id="score">0</dd></div>
+          <div><dt>Nível</dt><dd id="level">1</dd></div>
+          <div><dt>Linhas</dt><dd id="lines">0</dd></div>
+        </dl>
+        <button id="startBtn">Iniciar missão</button>
+      </div>
+
+      <div class="frame board-frame">
+        <canvas id="game" width="300" height="600" aria-label="Tabuleiro do jogo"></canvas>
+      </div>
+
+      <div class="frame radar-frame">
+        <h2>Próxima peça</h2>
+        <canvas id="next" width="150" height="150"></canvas>
+        <p id="status">Aguardando decolagem...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
